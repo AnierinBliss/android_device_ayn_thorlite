@@ -1,0 +1,11 @@
+## All proprietary files from this list, unless pinned and noted otherwise, are
+## from ThorLite.20251223.155812
+
+# Audio firmware
+vendor/firmware/aw883xx_acf.bin
+
+# MCU firmware
+vendor/firmware/mcuapp_firmware.bin
+
+# Sensors
+vendor/etc/sensors/config/kona_hdk_qmi8658_0.json
